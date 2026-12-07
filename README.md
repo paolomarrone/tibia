@@ -26,7 +26,9 @@ Copyright (C) 2021-2026 Orastron Srl unipersonale.
 
 Authors: Stefano D'Angelo, Paolo Marrone.
 
-All the code in the repo is released under GPLv3. See the LICENSE file.
+Tibia is released under GPLv3. See the LICENSE file.
+The generator includes the template engine from the doT 1.1.3 package,
+distributed under the [MIT license](vendor/dot/LICENSE).
 
 VST is a registered trademark of Steinberg Media Technologies GmbH.
 

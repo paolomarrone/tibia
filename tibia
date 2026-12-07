@@ -116,7 +116,7 @@ if (outputData) {
 }
 */
 
-var doT = require("dot");
+var doT = require("./vendor/dot/doT.js");
 doT.templateSettings.strip = false;
 
 var templateStack = [ template ];
